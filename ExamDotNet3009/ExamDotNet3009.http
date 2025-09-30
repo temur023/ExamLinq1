@@ -1,0 +1,6 @@
+@ExamDotNet3009_HostAddress = http://localhost:5151
+
+GET {{ExamDotNet3009_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
